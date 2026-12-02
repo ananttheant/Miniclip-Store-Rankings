@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-01T13:47:19.719Z",
+ "generated_at": "2026-12-02T19:44:45.288Z",
  "stores": {
   "itunes": {
-   "updated_at": "2026-12-01T13:47:19.399Z",
+   "updated_at": "2026-12-02T19:44:44.786Z",
    "total": 100,
-   "miniclip_count": 5
+   "miniclip_count": 6
   },
   "google_play": {
-   "updated_at": "2026-12-01T13:47:19.718Z",
+   "updated_at": "2026-12-02T19:44:45.287Z",
    "total": 100,
    "miniclip_count": 3
   }

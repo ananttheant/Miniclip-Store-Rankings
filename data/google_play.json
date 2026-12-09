@@ -1,10 +1,10 @@
 {
  "store": "google_play",
- "updated_at": "2026-12-08T09:28:21.005Z",
+ "updated_at": "2026-12-09T09:06:41.522Z",
  "source": "Google Play · Top Free Games (US)",
- "generated_at": "2026-12-08T09:28:21.005Z",
+ "generated_at": "2026-12-09T09:06:41.522Z",
  "total": 100,
- "miniclip_count": 4,
+ "miniclip_count": 3,
  "games": [
   {
    "rank": 1,
@@ -53,15 +53,6 @@
   },
   {
    "rank": 6,
-   "id": "com.webyerim.game.word.jam",
-   "name": "Word Jam - Screw Puzzle",
-   "publisher": "iKame Games - Zego Studio",
-   "icon": "https://play-lh.googleusercontent.com/sJL3f_Hfi3pslfXZZRaHDQrlx2i2iHmurlPEL2PaOIhQOwoxrGrsMs6YgMtFl9lI57E2iYP7mfQU-0egWAxR-c8",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.webyerim.game.word.jam",
-   "studio": null
-  },
-  {
-   "rank": 7,
    "id": "com.block.juggle",
    "name": "Block Blast!",
    "publisher": "HungryStudio",
@@ -70,21 +61,30 @@
    "studio": null
   },
   {
+   "rank": 7,
+   "id": "com.vitastudio.mahjong",
+   "name": "Vita Mahjong",
+   "publisher": "Vita Studio.",
+   "icon": "https://play-lh.googleusercontent.com/ioTu_sdNBDPnNsW2I-fHJgxsfOVmQr7wbtJOELatIcpPdToqSnmxsYTa3U7RdXrE1QSp1RBBscN6aNYSnkc",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.vitastudio.mahjong",
+   "studio": null
+  },
+  {
    "rank": 8,
-   "id": "com.epicgames.fortnite",
-   "name": "Fortnite",
-   "publisher": "Epic Games, Inc",
-   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYYhIIODJKqWC7oksLApktyyk2xKOzeSmX5fDNSYzbRXyUGIecO7EABay6eUss3q8eJ66NXDdbnBhUzpBcgkFEZf2zfnoiS",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.epicgames.fortnite",
+   "id": "com.agavegames.findthecat2",
+   "name": "Find The Cat 2 - Spot It!",
+   "publisher": "Agave Games",
+   "icon": "https://play-lh.googleusercontent.com/HYJXaueeICWwIMzbpoJFNSfmerd0BY77gQSJd7ZCm-mXeHSMOmnq7677UwJLrWC17e20a3ZwacNqvVtpSJAzmlM",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.agavegames.findthecat2",
    "studio": null
   },
   {
    "rank": 9,
-   "id": "io.voodoo.paper2",
-   "name": "Paper.io 2",
-   "publisher": "VOODOO",
-   "icon": "https://play-lh.googleusercontent.com/PSMBBIWBFv1UWUP4NBv7LlvAwbZjv0CTPhiEzfoW_53-YcMbGcSb0yZtPfn9xjk4dzIh-QA9BMmpruSUXBZflJY",
-   "dev_url": "https://play.google.com/store/apps/details?id=io.voodoo.paper2",
+   "id": "com.webyerim.game.word.jam",
+   "name": "Word Jam - Screw Puzzle",
+   "publisher": "iKame Games - Zego Studio",
+   "icon": "https://play-lh.googleusercontent.com/sJL3f_Hfi3pslfXZZRaHDQrlx2i2iHmurlPEL2PaOIhQOwoxrGrsMs6YgMtFl9lI57E2iYP7mfQU-0egWAxR-c8",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.webyerim.game.word.jam",
    "studio": null
   },
   {
@@ -98,24 +98,6 @@
   },
   {
    "rank": 11,
-   "id": "com.fc.electronic.repair.shop.simulator",
-   "name": "Cozy Repair™",
-   "publisher": "FALCON GAMES",
-   "icon": "https://play-lh.googleusercontent.com/2gQvTkOPfCINt7Cd9z-HCehT5qjAmQMtMxrKamWuVg3Ls0hcZ2sg8yCf1V7Mz1uEM78XOHhVC85CELg4rpOiCA",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.fc.electronic.repair.shop.simulator",
-   "studio": null
-  },
-  {
-   "rank": 12,
-   "id": "com.vitastudio.mahjong",
-   "name": "Vita Mahjong",
-   "publisher": "Vita Studio.",
-   "icon": "https://play-lh.googleusercontent.com/ioTu_sdNBDPnNsW2I-fHJgxsfOVmQr7wbtJOELatIcpPdToqSnmxsYTa3U7RdXrE1QSp1RBBscN6aNYSnkc",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.vitastudio.mahjong",
-   "studio": null
-  },
-  {
-   "rank": 13,
    "id": "com.sled.surfers.game",
    "name": "Sled Surfers",
    "publisher": "CrazyLabs LTD",
@@ -124,7 +106,34 @@
    "studio": null
   },
   {
+   "rank": 12,
+   "id": "com.epicgames.fortnite",
+   "name": "Fortnite",
+   "publisher": "Epic Games, Inc",
+   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYYhIIODJKqWC7oksLApktyyk2xKOzeSmX5fDNSYzbRXyUGIecO7EABay6eUss3q8eJ66NXDdbnBhUzpBcgkFEZf2zfnoiS",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.epicgames.fortnite",
+   "studio": null
+  },
+  {
+   "rank": 13,
+   "id": "io.voodoo.paper2",
+   "name": "Paper.io 2",
+   "publisher": "VOODOO",
+   "icon": "https://play-lh.googleusercontent.com/PSMBBIWBFv1UWUP4NBv7LlvAwbZjv0CTPhiEzfoW_53-YcMbGcSb0yZtPfn9xjk4dzIh-QA9BMmpruSUXBZflJY",
+   "dev_url": "https://play.google.com/store/apps/details?id=io.voodoo.paper2",
+   "studio": null
+  },
+  {
    "rank": 14,
+   "id": "com.fc.electronic.repair.shop.simulator",
+   "name": "Cozy Repair™",
+   "publisher": "FALCON GAMES",
+   "icon": "https://play-lh.googleusercontent.com/2gQvTkOPfCINt7Cd9z-HCehT5qjAmQMtMxrKamWuVg3Ls0hcZ2sg8yCf1V7Mz1uEM78XOHhVC85CELg4rpOiCA",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.fc.electronic.repair.shop.simulator",
+   "studio": null
+  },
+  {
+   "rank": 15,
    "id": "com.fungames.blockcraft",
    "name": "Block Craft 3D：Building Game",
    "publisher": "Wildlife Studios",
@@ -133,34 +142,7 @@
    "studio": null
   },
   {
-   "rank": 15,
-   "id": "com.agavegames.findthecat2",
-   "name": "Find The Cat 2 - Spot It!",
-   "publisher": "Agave Games",
-   "icon": "https://play-lh.googleusercontent.com/HYJXaueeICWwIMzbpoJFNSfmerd0BY77gQSJd7ZCm-mXeHSMOmnq7677UwJLrWC17e20a3ZwacNqvVtpSJAzmlM",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.agavegames.findthecat2",
-   "studio": null
-  },
-  {
    "rank": 16,
-   "id": "com.nebula.mahjongtile",
-   "name": "Mahjong Blast",
-   "publisher": "Nebula  Studio",
-   "icon": "https://play-lh.googleusercontent.com/TI3V-L97u0uD71zlKkTS00KBLNVHlI2aERPwu0-Xe6-_X7xk_czyiSyPrj2UZlYXWcXoWmyv_kUHA9S9TxDD",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.nebula.mahjongtile",
-   "studio": null
-  },
-  {
-   "rank": 17,
-   "id": "com.nebula.rotaterings",
-   "name": "Rotate Rings",
-   "publisher": "Nebula  Studio",
-   "icon": "https://play-lh.googleusercontent.com/DPjwBJC12pcLpMvNxcgIneiJk07hdOtRR7LhZ8-TT7sbJXQ7n6jk0LnCFMwg_vLPHY0WuLH8vWAiqFZmsL0HuQ",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.nebula.rotaterings",
-   "studio": null
-  },
-  {
-   "rank": 18,
    "id": "com.agavegames.wordtiles",
    "name": "Word Tiles - Relaxing Puzzle",
    "publisher": "Agave Games",
@@ -169,12 +151,30 @@
    "studio": null
   },
   {
-   "rank": 19,
+   "rank": 17,
+   "id": "com.nebula.mahjongtile",
+   "name": "Mahjong Blast",
+   "publisher": "Nebula  Studio",
+   "icon": "https://play-lh.googleusercontent.com/TI3V-L97u0uD71zlKkTS00KBLNVHlI2aERPwu0-Xe6-_X7xk_czyiSyPrj2UZlYXWcXoWmyv_kUHA9S9TxDD",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.nebula.mahjongtile",
+   "studio": null
+  },
+  {
+   "rank": 18,
    "id": "com.chess",
    "name": "Chess - Play and Learn Online",
    "publisher": "Chess.com",
    "icon": "https://play-lh.googleusercontent.com/JO7Z75U1oypXpNTAklroO5emKWePni0sK9zn1E_nRgqmbAHoMxz1oQHDfSTpcycdht92dTBejkpEDXttGeCWN74",
    "dev_url": "https://play.google.com/store/apps/details?id=com.chess",
+   "studio": null
+  },
+  {
+   "rank": 19,
+   "id": "com.nebula.rotaterings",
+   "name": "Rotate Rings",
+   "publisher": "Nebula  Studio",
+   "icon": "https://play-lh.googleusercontent.com/DPjwBJC12pcLpMvNxcgIneiJk07hdOtRR7LhZ8-TT7sbJXQ7n6jk0LnCFMwg_vLPHY0WuLH8vWAiqFZmsL0HuQ",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.nebula.rotaterings",
    "studio": null
   },
   {
@@ -188,20 +188,20 @@
   },
   {
    "rank": 21,
-   "id": "com.tank.busters",
-   "name": "Tank Busters: Cannon Battle",
-   "publisher": "SayGames Ltd",
-   "icon": "https://play-lh.googleusercontent.com/W4-qL3Lppsq9xL37hg0DDVSKKNieBNx9zVGMjyUdbs7eU2bGri5k-a1FLXaGnCC_BRFPh209WjnQhQRsh6VBTZ0",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.tank.busters",
-   "studio": null
-  },
-  {
-   "rank": 22,
    "id": "jp.co.goodroid.hyper.puzzle.arrows3dcubepuzzle",
    "name": "CubeAway - 3DPuzzle",
    "publisher": "GOODROID,Inc.",
    "icon": "https://play-lh.googleusercontent.com/k_9MZtpdy3gYNVgynIWwv-1omuSkl4WGr5bOKYT-PJDC5PsEdFQMXWEBU7Jr3TfyjeBviAD3DN3_2KpDhGfa",
    "dev_url": "https://play.google.com/store/apps/details?id=jp.co.goodroid.hyper.puzzle.arrows3dcubepuzzle",
+   "studio": null
+  },
+  {
+   "rank": 22,
+   "id": "com.tank.busters",
+   "name": "Tank Busters: Cannon Battle",
+   "publisher": "SayGames Ltd",
+   "icon": "https://play-lh.googleusercontent.com/W4-qL3Lppsq9xL37hg0DDVSKKNieBNx9zVGMjyUdbs7eU2bGri5k-a1FLXaGnCC_BRFPh209WjnQhQRsh6VBTZ0",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.tank.busters",
    "studio": null
   },
   {
@@ -215,15 +215,6 @@
   },
   {
    "rank": 24,
-   "id": "com.HoYoverse.Planet",
-   "name": "Petit Planet",
-   "publisher": "COGNOSPHERE PTE. LTD.",
-   "icon": "https://play-lh.googleusercontent.com/9FI3Ynto6pCldvXRHps-U_IcrKaVUlUZ6H-OsLANOr7-pshvIeN6DdmgMMXyStbE3wQl5qE57EhVDiii9YseHQ",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.HoYoverse.Planet",
-   "studio": null
-  },
-  {
-   "rank": 25,
    "id": "com.grandgames.magicsort",
    "name": "Magic Sort!",
    "publisher": "Grand Games A.Ş.",
@@ -232,43 +223,16 @@
    "studio": null
   },
   {
+   "rank": 25,
+   "id": "com.agavegames.hexaword",
+   "name": "Hexa Word - Relaxing Puzzle",
+   "publisher": "Agave Plus",
+   "icon": "https://play-lh.googleusercontent.com/F1qDIQUZI7K4rNKNsjEmIwIDPBT6yAHsBsTv7OJKGWzqYmXSU_y13KyIGIf_k6NqgkJxkb49eyJeDKQtsfAXmQ",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.agavegames.hexaword",
+   "studio": null
+  },
+  {
    "rank": 26,
-   "id": "com.pocket.sort.coin.puzzle.game",
-   "name": "Pocket Sort: Coin Merge Puzzle",
-   "publisher": "SayGames Ltd",
-   "icon": "https://play-lh.googleusercontent.com/nB3aVJ6eYhfGa1m1EzgvE0RjH3C13v2wLLrwkQYzsG0427-jyQDopxiddjDOQNpOSoePVcl7jNgBUPXOCVmjXg",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.pocket.sort.coin.puzzle.game",
-   "studio": null
-  },
-  {
-   "rank": 27,
-   "id": "com.bf8.car.street.racing.game3d",
-   "name": "Gangster Miami RP: Grand City",
-   "publisher": "Universe Game Labs",
-   "icon": "https://play-lh.googleusercontent.com/3hGL5kTCD3wtJRXg7h0KZcmtWplh9SsemX9M8WTCZgzZK8M2aUMZmWn5kmd-ut1_-Y5yp5EIr6EeEvUnSmrab4U",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.bf8.car.street.racing.game3d",
-   "studio": null
-  },
-  {
-   "rank": 28,
-   "id": "com.grandgames.catblockjam",
-   "name": "Block Out! - Color Sort Puzzle",
-   "publisher": "Grand Games A.Ş.",
-   "icon": "https://play-lh.googleusercontent.com/JgD4PuYhmjs0poBoJ-qZrIKKKgIvLqLZ5ouOYjJHZa2cePVlPtA9xUA02hj8v-nAVJGuOEUwHYL4uARhsryxPv4",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.grandgames.catblockjam",
-   "studio": null
-  },
-  {
-   "rank": 29,
-   "id": "color.queue.shooter",
-   "name": "Sandy Bus: Masterpiece",
-   "publisher": "Hyper Surfer Games",
-   "icon": "https://play-lh.googleusercontent.com/75OO_fGatv7e2X1dlWspWSxcAsguMnq2nCNnOcqB6KPoLXhtOu7sTphFT5E6yRmM4iQ00JHCN-8vlDmecxryy0o",
-   "dev_url": "https://play.google.com/store/apps/details?id=color.queue.shooter",
-   "studio": null
-  },
-  {
-   "rank": 30,
    "id": "gridplus.busjam.carpuzzle",
    "name": "Bus Fever Party!",
    "publisher": "Lumi Games",
@@ -277,7 +241,16 @@
    "studio": null
   },
   {
-   "rank": 31,
+   "rank": 27,
+   "id": "com.grandgames.catblockjam",
+   "name": "Block Out! - Color Sort Puzzle",
+   "publisher": "Grand Games A.Ş.",
+   "icon": "https://play-lh.googleusercontent.com/JgD4PuYhmjs0poBoJ-qZrIKKKgIvLqLZ5ouOYjJHZa2cePVlPtA9xUA02hj8v-nAVJGuOEUwHYL4uARhsryxPv4",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.grandgames.catblockjam",
+   "studio": null
+  },
+  {
+   "rank": 28,
    "id": "com.sniper.shoot.hide.game",
    "name": "Shoot & Hide",
    "publisher": "CrazyLabs LTD",
@@ -286,16 +259,7 @@
    "studio": null
   },
   {
-   "rank": 32,
-   "id": "com.youmusic.magictiles",
-   "name": "Magic Tiles 3™ - Piano Game",
-   "publisher": "AMANOTES PTE. LTD.",
-   "icon": "https://play-lh.googleusercontent.com/SZZDDew5eKjkNs8TnY0LE6Cnp432EyGw17pdLgqLCqzSdq8Zhtesis70Wty27032ZBvt2tJDeVRIwxcUSOTbatE",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.youmusic.magictiles",
-   "studio": null
-  },
-  {
-   "rank": 33,
+   "rank": 29,
    "id": "com.QuestLab.DraftWar",
    "name": "Draft Showdown",
    "publisher": "VOODOO",
@@ -304,16 +268,34 @@
    "studio": null
   },
   {
-   "rank": 34,
-   "id": "com.rotatelab.cubeblast",
-   "name": "Cube Land Puzzle Game",
-   "publisher": "Rotatelab Yazilim ve Bilisim A.S.",
-   "icon": "https://play-lh.googleusercontent.com/OxZ_l4qJpJOVmuCiGAXBXSMA5EyJZsjik90OkXbbXCQjDW7ho99Rr2f7YjWxjidw1VTdM22d3XtUbTqV6eegxuc",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.rotatelab.cubeblast",
+   "rank": 30,
+   "id": "com.HoYoverse.Planet",
+   "name": "Petit Planet",
+   "publisher": "COGNOSPHERE PTE. LTD.",
+   "icon": "https://play-lh.googleusercontent.com/9FI3Ynto6pCldvXRHps-U_IcrKaVUlUZ6H-OsLANOr7-pshvIeN6DdmgMMXyStbE3wQl5qE57EhVDiii9YseHQ",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.HoYoverse.Planet",
    "studio": null
   },
   {
-   "rank": 35,
+   "rank": 31,
+   "id": "com.pocket.sort.coin.puzzle.game",
+   "name": "Pocket Sort: Coin Merge Puzzle",
+   "publisher": "SayGames Ltd",
+   "icon": "https://play-lh.googleusercontent.com/nB3aVJ6eYhfGa1m1EzgvE0RjH3C13v2wLLrwkQYzsG0427-jyQDopxiddjDOQNpOSoePVcl7jNgBUPXOCVmjXg",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.pocket.sort.coin.puzzle.game",
+   "studio": null
+  },
+  {
+   "rank": 32,
+   "id": "color.queue.shooter",
+   "name": "Sandy Bus: Masterpiece",
+   "publisher": "Hyper Surfer Games",
+   "icon": "https://play-lh.googleusercontent.com/75OO_fGatv7e2X1dlWspWSxcAsguMnq2nCNnOcqB6KPoLXhtOu7sTphFT5E6yRmM4iQ00JHCN-8vlDmecxryy0o",
+   "dev_url": "https://play.google.com/store/apps/details?id=color.queue.shooter",
+   "studio": null
+  },
+  {
+   "rank": 33,
    "id": "line.tangle.twist.away.puzzle",
    "name": "Line Tangle",
    "publisher": "BLANKZONET PTE. LTD.",
@@ -322,12 +304,30 @@
    "studio": null
   },
   {
+   "rank": 34,
+   "id": "com.bf8.car.street.racing.game3d",
+   "name": "Gangster Miami RP: Grand City",
+   "publisher": "Universe Game Labs",
+   "icon": "https://play-lh.googleusercontent.com/3hGL5kTCD3wtJRXg7h0KZcmtWplh9SsemX9M8WTCZgzZK8M2aUMZmWn5kmd-ut1_-Y5yp5EIr6EeEvUnSmrab4U",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.bf8.car.street.racing.game3d",
+   "studio": null
+  },
+  {
+   "rank": 35,
+   "id": "com.rotatelab.cubeblast",
+   "name": "Cube Land Puzzle Game",
+   "publisher": "Rotatelab Yazilim ve Bilisim A.S.",
+   "icon": "https://play-lh.googleusercontent.com/OxZ_l4qJpJOVmuCiGAXBXSMA5EyJZsjik90OkXbbXCQjDW7ho99Rr2f7YjWxjidw1VTdM22d3XtUbTqV6eegxuc",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.rotatelab.cubeblast",
+   "studio": null
+  },
+  {
    "rank": 36,
-   "id": "com.nebula.ropesort",
-   "name": "Rope Sort!",
-   "publisher": "Nebula  Studio",
-   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYqW3dMGhUrTwp4elOmGKEURlfk2b8SmtvEMIKm5lrsTCGkQQjyOqGU1HlypoEE7Luw8eYahA-JPGYoF6oY6-d6_c3HDSc",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.nebula.ropesort",
+   "id": "com.youmusic.magictiles",
+   "name": "Magic Tiles 3™ - Piano Game",
+   "publisher": "AMANOTES PTE. LTD.",
+   "icon": "https://play-lh.googleusercontent.com/SZZDDew5eKjkNs8TnY0LE6Cnp432EyGw17pdLgqLCqzSdq8Zhtesis70Wty27032ZBvt2tJDeVRIwxcUSOTbatE",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.youmusic.magictiles",
    "studio": null
   },
   {
@@ -341,42 +341,6 @@
   },
   {
    "rank": 38,
-   "id": "com.farlightgames.warline.gp.global",
-   "name": "Warline: Sniper Squad",
-   "publisher": "Powerfantasy HK Limited",
-   "icon": "https://play-lh.googleusercontent.com/XJM2uz8yxBb6BLJ-1qk2KNzPjWfNQdLPyWPSJDycuSwSyFiIangg7skGDM_sIrEmQVueqmWJQb63NFIwUEmAhA",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.farlightgames.warline.gp.global",
-   "studio": null
-  },
-  {
-   "rank": 39,
-   "id": "puzzle.happy.tidy.room",
-   "name": "Happy Tidy Room",
-   "publisher": "Brave Labs",
-   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaOiNKKaJHgbbE_6avCbdcQ01y0vb2VCFXSAp41RGD7e4JD-q3HoD4ow4uqUYayML1YrVLpPLkyTOYYd47JAmyJGZX5eCYk",
-   "dev_url": "https://play.google.com/store/apps/details?id=puzzle.happy.tidy.room",
-   "studio": null
-  },
-  {
-   "rank": 40,
-   "id": "com.playrix.township",
-   "name": "Township",
-   "publisher": "Playrix",
-   "icon": "https://play-lh.googleusercontent.com/bVg7mo4Mdc1bq882a-q3SxgiWKIiRLsW1MdYcwXvtLEDlXrKorLm3p8kHB2MUJhWL5tjVk6_-_I2DOAIwmR2EA",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.playrix.township",
-   "studio": null
-  },
-  {
-   "rank": 41,
-   "id": "com.sg.lastaura.army.zombie.shooter",
-   "name": "Last Combat: Z Shooter",
-   "publisher": "PIXEL KING PTE. LTD.",
-   "icon": "https://play-lh.googleusercontent.com/nzPK4TXqhO4b1JQ2RrWK54q6Slq0ArR9kALxHgNaSxUlZyfpf0yJkiGQ6PmNlg8d932X3MrB0WpcFNPMHyrrHw",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.sg.lastaura.army.zombie.shooter",
-   "studio": null
-  },
-  {
-   "rank": 42,
    "id": "com.oakever.arrows",
    "name": "Amaze GO!™",
    "publisher": "Oakever Games",
@@ -385,7 +349,25 @@
    "studio": null
   },
   {
-   "rank": 43,
+   "rank": 39,
+   "id": "com.playrix.township",
+   "name": "Township",
+   "publisher": "Playrix",
+   "icon": "https://play-lh.googleusercontent.com/bVg7mo4Mdc1bq882a-q3SxgiWKIiRLsW1MdYcwXvtLEDlXrKorLm3p8kHB2MUJhWL5tjVk6_-_I2DOAIwmR2EA",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.playrix.township",
+   "studio": null
+  },
+  {
+   "rank": 40,
+   "id": "com.nebula.ropesort",
+   "name": "Rope Sort!",
+   "publisher": "Nebula  Studio",
+   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYqW3dMGhUrTwp4elOmGKEURlfk2b8SmtvEMIKm5lrsTCGkQQjyOqGU1HlypoEE7Luw8eYahA-JPGYoF6oY6-d6_c3HDSc",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.nebula.ropesort",
+   "studio": null
+  },
+  {
+   "rank": 41,
    "id": "com.tiny.ride.game",
    "name": "Tiny Ride",
    "publisher": "CrazyLabs LTD",
@@ -394,25 +376,25 @@
    "studio": null
   },
   {
+   "rank": 42,
+   "id": "com.farlightgames.warline.gp.global",
+   "name": "Warline: Sniper Squad",
+   "publisher": "Powerfantasy HK Limited",
+   "icon": "https://play-lh.googleusercontent.com/XJM2uz8yxBb6BLJ-1qk2KNzPjWfNQdLPyWPSJDycuSwSyFiIangg7skGDM_sIrEmQVueqmWJQb63NFIwUEmAhA",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.farlightgames.warline.gp.global",
+   "studio": null
+  },
+  {
+   "rank": 43,
+   "id": "puzzle.happy.tidy.room",
+   "name": "Happy Tidy Room",
+   "publisher": "Brave Labs",
+   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaOiNKKaJHgbbE_6avCbdcQ01y0vb2VCFXSAp41RGD7e4JD-q3HoD4ow4uqUYayML1YrVLpPLkyTOYYd47JAmyJGZX5eCYk",
+   "dev_url": "https://play.google.com/store/apps/details?id=puzzle.happy.tidy.room",
+   "studio": null
+  },
+  {
    "rank": 44,
-   "id": "io.supercent.bulldozermasters",
-   "name": "Bulldozer Master: Crush & Mine",
-   "publisher": "Supercent, Inc.",
-   "icon": "https://play-lh.googleusercontent.com/BPM2LegAT0uRT8GO_i3jCkvsO6GlkMVqSNadRm1ApHAu1GG1D_vOmnHXOQSOK7fMT0mLQ-b9ZwNdkADshwpuaw",
-   "dev_url": "https://play.google.com/store/apps/details?id=io.supercent.bulldozermasters",
-   "studio": null
-  },
-  {
-   "rank": 45,
-   "id": "com.agavegames.hexaword",
-   "name": "Hexa Word - Relaxing Puzzle",
-   "publisher": "Agave Plus",
-   "icon": "https://play-lh.googleusercontent.com/F1qDIQUZI7K4rNKNsjEmIwIDPBT6yAHsBsTv7OJKGWzqYmXSU_y13KyIGIf_k6NqgkJxkb49eyJeDKQtsfAXmQ",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.agavegames.hexaword",
-   "studio": null
-  },
-  {
-   "rank": 46,
    "id": "com.scopely.monopolygo",
    "name": "MONOPOLY GO!",
    "publisher": "Scopely",
@@ -421,7 +403,7 @@
    "studio": null
   },
   {
-   "rank": 47,
+   "rank": 45,
    "id": "com.combo.yarnflow",
    "name": "Yarn Loop: Knit Puzzle",
    "publisher": "Combo Game",
@@ -430,30 +412,48 @@
    "studio": null
   },
   {
+   "rank": 46,
+   "id": "io.supercent.bulldozermasters",
+   "name": "Bulldozer Master: Crush & Mine",
+   "publisher": "Supercent, Inc.",
+   "icon": "https://play-lh.googleusercontent.com/BPM2LegAT0uRT8GO_i3jCkvsO6GlkMVqSNadRm1ApHAu1GG1D_vOmnHXOQSOK7fMT0mLQ-b9ZwNdkADshwpuaw",
+   "dev_url": "https://play.google.com/store/apps/details?id=io.supercent.bulldozermasters",
+   "studio": null
+  },
+  {
+   "rank": 47,
+   "id": "in.playsimple.wordsearch",
+   "name": "Word Search Explorer",
+   "publisher": "PlaySimple Games",
+   "icon": "https://play-lh.googleusercontent.com/BhSjXMNR8wZi48F4NWlRhskKyM_pa8DFNzisNTTa8_16uLNCk5nsZo_3fCmo1szCv05Qpe6VHNZBUsWBtSpjpA",
+   "dev_url": "https://play.google.com/store/apps/details?id=in.playsimple.wordsearch",
+   "studio": null
+  },
+  {
    "rank": 48,
-   "id": "com.metax.obby.escape.run",
-   "name": "Keyboard Escape: +1 Speed ASMR",
-   "publisher": "Goldoint",
-   "icon": "https://play-lh.googleusercontent.com/QJ0VDPM6VOPGtYQAbdG6AuraNRfUA4O3qenkEhE-IqEuy58NuoVMSA17G62xaNVMSp8VTTZDKsYiM02W3pEKkw",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.metax.obby.escape.run",
+   "id": "com.sg.lastaura.army.zombie.shooter",
+   "name": "Last Combat: Z Shooter",
+   "publisher": "PIXEL KING PTE. LTD.",
+   "icon": "https://play-lh.googleusercontent.com/nzPK4TXqhO4b1JQ2RrWK54q6Slq0ArR9kALxHgNaSxUlZyfpf0yJkiGQ6PmNlg8d932X3MrB0WpcFNPMHyrrHw",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.sg.lastaura.army.zombie.shooter",
    "studio": null
   },
   {
    "rank": 49,
+   "id": "com.cscmobi.livestream.idle.clicker",
+   "name": "Viral Streamer: Idle Clicker",
+   "publisher": "CSCMobi Studios",
+   "icon": "https://play-lh.googleusercontent.com/7p66Yw_dwLu-7HIl_jVejjSGpD5QkmsTz-DP4ks6avNoignQkQFeuEtdbjLAQOjiAxcTfMk6GjyxCkAPHflNaVM",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.cscmobi.livestream.idle.clicker",
+   "studio": null
+  },
+  {
+   "rank": 50,
    "id": "com.brain.crazy.joygame",
    "name": "Brain Puzzle 3: Crazy Mind",
    "publisher": "JoyGame Studio",
    "icon": "https://play-lh.googleusercontent.com/bCtEfX_NfLAGYP0X2S9ljw9Om275m99gBKplQbmH4O_c02B8TjVCJEH6t4ENXhTqw6L6rRyicDa511_zzDme-A",
    "dev_url": "https://play.google.com/store/apps/details?id=com.brain.crazy.joygame",
-   "studio": null
-  },
-  {
-   "rank": 50,
-   "id": "com.gl.unbolt",
-   "name": "Bolt Out - Brain Puzzle Games",
-   "publisher": "Loyalty Gaming",
-   "icon": "https://play-lh.googleusercontent.com/mzMw2Ob7YM4SWr4rPu4AfCyjeY0BS1VNARPWT4CiPOaNbwkDYzqr2ADKl040encQxM2qF-02fSKOszuh3rVq-g",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.gl.unbolt",
    "studio": null
   },
   {
@@ -467,11 +467,11 @@
   },
   {
    "rank": 52,
-   "id": "in.playsimple.wordsearch",
-   "name": "Word Search Explorer",
-   "publisher": "PlaySimple Games",
-   "icon": "https://play-lh.googleusercontent.com/BhSjXMNR8wZi48F4NWlRhskKyM_pa8DFNzisNTTa8_16uLNCk5nsZo_3fCmo1szCv05Qpe6VHNZBUsWBtSpjpA",
-   "dev_url": "https://play.google.com/store/apps/details?id=in.playsimple.wordsearch",
+   "id": "io.heseri.rock",
+   "name": "Just a Rock",
+   "publisher": "Heseri Games",
+   "icon": "https://play-lh.googleusercontent.com/3aIATE6qkH6FdWq4_8ReNhixo7su5OMsmwpLiTQwPfjDLgkOgLoVU0sKzvCk5Ra_V4eYaw3pDCGBInXjj30OQtg",
+   "dev_url": "https://play.google.com/store/apps/details?id=io.heseri.rock",
    "studio": null
   },
   {
@@ -485,15 +485,24 @@
   },
   {
    "rank": 54,
-   "id": "io.heseri.rock",
-   "name": "Just a Rock",
-   "publisher": "Heseri Games",
-   "icon": "https://play-lh.googleusercontent.com/3aIATE6qkH6FdWq4_8ReNhixo7su5OMsmwpLiTQwPfjDLgkOgLoVU0sKzvCk5Ra_V4eYaw3pDCGBInXjj30OQtg",
-   "dev_url": "https://play.google.com/store/apps/details?id=io.heseri.rock",
+   "id": "com.gl.unbolt",
+   "name": "Bolt Out - Brain Puzzle Games",
+   "publisher": "Loyalty Gaming",
+   "icon": "https://play-lh.googleusercontent.com/mzMw2Ob7YM4SWr4rPu4AfCyjeY0BS1VNARPWT4CiPOaNbwkDYzqr2ADKl040encQxM2qF-02fSKOszuh3rVq-g",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.gl.unbolt",
    "studio": null
   },
   {
    "rank": 55,
+   "id": "com.metax.obby.escape.run",
+   "name": "Keyboard Escape: +1 Speed ASMR",
+   "publisher": "Goldoint",
+   "icon": "https://play-lh.googleusercontent.com/QJ0VDPM6VOPGtYQAbdG6AuraNRfUA4O3qenkEhE-IqEuy58NuoVMSA17G62xaNVMSp8VTTZDKsYiM02W3pEKkw",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.metax.obby.escape.run",
+   "studio": null
+  },
+  {
+   "rank": 56,
    "id": "com.nebula.mahjonglite",
    "name": "Mahjong Lite",
    "publisher": "Nebula  Studio",
@@ -502,21 +511,12 @@
    "studio": null
   },
   {
-   "rank": 56,
-   "id": "com.pixel.art.coloring.color.number",
-   "name": "Happy Color®: Color by Number",
-   "publisher": "X-FLOW",
-   "icon": "https://play-lh.googleusercontent.com/SrSr_L4l99jgmGMy79N0_mEhpdn-fBqpg1hxobrs_daqRyZU-IUaiz3_07Bx-c5fB8JtHE0R5HpB2S8V3XAfJTs",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.pixel.art.coloring.color.number",
-   "studio": null
-  },
-  {
    "rank": 57,
-   "id": "com.tfgco.apps.coloring.free.color.by.number",
-   "name": "Color by Number：Coloring Games",
-   "publisher": "Wildlife Studios",
-   "icon": "https://play-lh.googleusercontent.com/XRROCU10EenYkIVwgELctilhZRq4n9EX-G5aCaW4LaAgTVyczXN93lukhtq2RhyNV4Kzy5mKohW8VVhKJfTA9Q",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.tfgco.apps.coloring.free.color.by.number",
+   "id": "com.moonactive.cmboard",
+   "name": "Coin Master - Board Adventure",
+   "publisher": "Moon Active",
+   "icon": "https://play-lh.googleusercontent.com/pFMYxxHpIsLKeaxO9wjVRpAsgMaLKbT1kPwofNQtGi69-6fF_eUyIViAMY66auDrvsJnw2h6S5rpF8XaZcrm",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.moonactive.cmboard",
    "studio": null
   },
   {
@@ -530,69 +530,6 @@
   },
   {
    "rank": 59,
-   "id": "com.moonactive.jellybusters",
-   "name": "Jelly Busters: Puzzle Game",
-   "publisher": "Moon Active",
-   "icon": "https://play-lh.googleusercontent.com/xvryizEMjZtxeFR2ec01RfxhlQQUOqrP94P38He8Y6xfq8eTODMYNDWVdsd-EfcWtp5sA9e4Rx5M34e3ptSv7A",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.moonactive.jellybusters",
-   "studio": null
-  },
-  {
-   "rank": 60,
-   "id": "com.cscmobi.livestream.idle.clicker",
-   "name": "Viral Streamer: Idle Clicker",
-   "publisher": "CSCMobi Studios",
-   "icon": "https://play-lh.googleusercontent.com/7p66Yw_dwLu-7HIl_jVejjSGpD5QkmsTz-DP4ks6avNoignQkQFeuEtdbjLAQOjiAxcTfMk6GjyxCkAPHflNaVM",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.cscmobi.livestream.idle.clicker",
-   "studio": null
-  },
-  {
-   "rank": 61,
-   "id": "com.tocaboca.tocalifeworld",
-   "name": "Toca Boca World",
-   "publisher": "Toca Boca",
-   "icon": "https://play-lh.googleusercontent.com/lEKobEaVYFjKzD0vrCvemdfwHOcMGMWBjBZ4h_bmN159rdvNOAIc8Zrtc5S6MfDWi9AU8B4_bD07JPT0oBmQng",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.tocaboca.tocalifeworld",
-   "studio": null
-  },
-  {
-   "rank": 62,
-   "id": "io.supercent.linkedcubic",
-   "name": "Snake Clash!",
-   "publisher": "Supercent, Inc.",
-   "icon": "https://play-lh.googleusercontent.com/Fn91f9AaIOMqiUGloLfSpA384sfuFdp8ZKF4fAte4T5KSXC-07GMFSriOorIyvkOvy0v2uB_8xIb4ozawiKh",
-   "dev_url": "https://play.google.com/store/apps/details?id=io.supercent.linkedcubic",
-   "studio": null
-  },
-  {
-   "rank": 63,
-   "id": "com.loomgames.pixelflow",
-   "name": "Pixel Flow!",
-   "publisher": "Loom Games A.Ş.",
-   "icon": "https://play-lh.googleusercontent.com/FvAiHRhj8Wo1vO_4ez1V8ChSJKAw46dos-FEIkbmNs_wtbDKg0Y9eyVJe1hJn2R-mwyr4_LmWkIGJCHHY74K",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.loomgames.pixelflow",
-   "studio": null
-  },
-  {
-   "rank": 64,
-   "id": "com.robtopx.geometryjumplite",
-   "name": "Geometry Dash Lite",
-   "publisher": "RobTop Games",
-   "icon": "https://play-lh.googleusercontent.com/StEbdIF-rV4EoYfIdaP07zClA50KSs-i9o12kceyecfw8R0nwYfzqV64h3UlEzh_fCqxyNCj7Bb7ro86pfYDsSU",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjumplite",
-   "studio": null
-  },
-  {
-   "rank": 65,
-   "id": "com.tripledot.blockbash",
-   "name": "Woodoku Blast",
-   "publisher": "Tripledot Studios Limited",
-   "icon": "https://play-lh.googleusercontent.com/3zYytd77MXlmtvwNZW_L0icufZPK2EIVBpa-asmPeVTaWdZvnL_ERldsqM_ujX6PfclG4A5jbvC9w1vZk6MDpQ",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.tripledot.blockbash",
-   "studio": null
-  },
-  {
-   "rank": 66,
    "id": "com.king.candycrushsaga",
    "name": "Candy Crush Saga",
    "publisher": "King",
@@ -601,16 +538,25 @@
    "studio": null
   },
   {
-   "rank": 67,
-   "id": "com.paradyme.solarsmash",
-   "name": "Solar Smash",
-   "publisher": "Paradyme Games",
-   "icon": "https://play-lh.googleusercontent.com/HaveelKE4sE8wHW3_t8iOOeoG5Ec7r-DBQKEsTIF8BRtnOfghvXNByGwHtEr72EO8EIB2WC8O3DHh4Gfdbh8dQ",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.paradyme.solarsmash",
+   "rank": 60,
+   "id": "com.tripledot.blockbash",
+   "name": "Woodoku Blast",
+   "publisher": "Tripledot Studios Limited",
+   "icon": "https://play-lh.googleusercontent.com/3zYytd77MXlmtvwNZW_L0icufZPK2EIVBpa-asmPeVTaWdZvnL_ERldsqM_ujX6PfclG4A5jbvC9w1vZk6MDpQ",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.tripledot.blockbash",
    "studio": null
   },
   {
-   "rank": 68,
+   "rank": 61,
+   "id": "com.tfgco.apps.coloring.free.color.by.number",
+   "name": "Color by Number：Coloring Games",
+   "publisher": "Wildlife Studios",
+   "icon": "https://play-lh.googleusercontent.com/XRROCU10EenYkIVwgELctilhZRq4n9EX-G5aCaW4LaAgTVyczXN93lukhtq2RhyNV4Kzy5mKohW8VVhKJfTA9Q",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.tfgco.apps.coloring.free.color.by.number",
+   "studio": null
+  },
+  {
+   "rank": 62,
    "id": "puzzle.yarn.sort.craze",
    "name": "Yarn Sort Craze!",
    "publisher": "Brave Labs",
@@ -619,52 +565,16 @@
    "studio": null
   },
   {
-   "rank": 69,
-   "id": "com.loop.packedloop",
-   "name": "Parking Loop",
-   "publisher": "Loop Games A.S.",
-   "icon": "https://play-lh.googleusercontent.com/-6twuEMPoij1qkvaEbMow3MVYzbKDX-sxiQ7Rc0BfBOoKtxZrCFRWErCldaYJmFo2EuwRVPejJZT8vg7eH0ZDKQ",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.loop.packedloop",
+   "rank": 63,
+   "id": "com.pixel.art.coloring.color.number",
+   "name": "Happy Color®: Color by Number",
+   "publisher": "X-FLOW",
+   "icon": "https://play-lh.googleusercontent.com/SrSr_L4l99jgmGMy79N0_mEhpdn-fBqpg1hxobrs_daqRyZU-IUaiz3_07Bx-c5fB8JtHE0R5HpB2S8V3XAfJTs",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.pixel.art.coloring.color.number",
    "studio": null
   },
   {
-   "rank": 70,
-   "id": "games.redbricks.businessworld",
-   "name": "Business World: Poor to Rich",
-   "publisher": "Appodeal Accelerator Labs",
-   "icon": "https://play-lh.googleusercontent.com/AHhvJokuJLwuvdrxJ7LRzfUqkQNXdXgY6nfn2rwi7EnqRzXOdr7Tj9C_vwqlqpJOsXEnL5KisN548bl1RsMclA",
-   "dev_url": "https://play.google.com/store/apps/details?id=games.redbricks.businessworld",
-   "studio": null
-  },
-  {
-   "rank": 71,
-   "id": "com.playstrom.keycap",
-   "name": "My KeyCap — ASMR Clicker",
-   "publisher": "SayGames Ltd",
-   "icon": "https://play-lh.googleusercontent.com/5lCMnDVbSAa3J46w9bLts9nC6vJJ0M8M_gTjFG5IWzRzKXbp0n2vkHws4BxOdMmPQT4jor8R00M6ilQ6bahldw",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.playstrom.keycap",
-   "studio": null
-  },
-  {
-   "rank": 72,
-   "id": "com.lavalabs.horderush",
-   "name": "Horde Rush",
-   "publisher": "LAVA LABS OYUN YAZILIM VE PAZARLAMA ANONİM ŞİRKETİ",
-   "icon": "https://play-lh.googleusercontent.com/khVrwiVsh8__1enCIUHDrDUO_PyknfTmSqVR221ZvU89aWoFh3lElF0dhrJ75sDxoVwoNmyWo3qxQSNFeQPA",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.lavalabs.horderush",
-   "studio": null
-  },
-  {
-   "rank": 73,
-   "id": "hidden.object.find.seek.search.mystery.puzzle.games.free",
-   "name": "Hidden Object Games: Seek It",
-   "publisher": "NimbleMind Network Inc.",
-   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaXisGzWceDf0ONXb2nVZZZYiZPYSXvUUQpmM48Grdk4qeDFEiRZ433A1dytZNX1We45VSQ0IOGhF1ByPLpOpwDe7fDK2g",
-   "dev_url": "https://play.google.com/store/apps/details?id=hidden.object.find.seek.search.mystery.puzzle.games.free",
-   "studio": null
-  },
-  {
-   "rank": 74,
+   "rank": 64,
    "id": "com.greatplay.farklecash",
    "name": "Fast Cash Farkle",
    "publisher": "GreatPlay App",
@@ -673,7 +583,70 @@
    "studio": null
   },
   {
-   "rank": 75,
+   "rank": 65,
+   "id": "find.tidy.house.sort.puzzle.game",
+   "name": "Tidy House: Find Objects",
+   "publisher": "Shycheese",
+   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZbVL57uT_uxILCaEGyWVs2isoywq9o-DCQtMVJVyWSnloKFPl-ijSOkLgUGYuFjTrhfoCST1vxZ5UcBKVflFzqj8w6Hi8W",
+   "dev_url": "https://play.google.com/store/apps/details?id=find.tidy.house.sort.puzzle.game",
+   "studio": null
+  },
+  {
+   "rank": 66,
+   "id": "com.loomgames.pixelflow",
+   "name": "Pixel Flow!",
+   "publisher": "Loom Games A.Ş.",
+   "icon": "https://play-lh.googleusercontent.com/FvAiHRhj8Wo1vO_4ez1V8ChSJKAw46dos-FEIkbmNs_wtbDKg0Y9eyVJe1hJn2R-mwyr4_LmWkIGJCHHY74K",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.loomgames.pixelflow",
+   "studio": null
+  },
+  {
+   "rank": 67,
+   "id": "games.redbricks.businessworld",
+   "name": "Business World: Poor to Rich",
+   "publisher": "Appodeal Accelerator Labs",
+   "icon": "https://play-lh.googleusercontent.com/AHhvJokuJLwuvdrxJ7LRzfUqkQNXdXgY6nfn2rwi7EnqRzXOdr7Tj9C_vwqlqpJOsXEnL5KisN548bl1RsMclA",
+   "dev_url": "https://play.google.com/store/apps/details?id=games.redbricks.businessworld",
+   "studio": null
+  },
+  {
+   "rank": 68,
+   "id": "com.moonactive.jellybusters",
+   "name": "Jelly Busters: Puzzle Game",
+   "publisher": "Moon Active",
+   "icon": "https://play-lh.googleusercontent.com/xvryizEMjZtxeFR2ec01RfxhlQQUOqrP94P38He8Y6xfq8eTODMYNDWVdsd-EfcWtp5sA9e4Rx5M34e3ptSv7A",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.moonactive.jellybusters",
+   "studio": null
+  },
+  {
+   "rank": 69,
+   "id": "hidden.object.find.seek.search.mystery.puzzle.games.free",
+   "name": "Hidden Object Games: Seek It",
+   "publisher": "NimbleMind Network Inc.",
+   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaXisGzWceDf0ONXb2nVZZZYiZPYSXvUUQpmM48Grdk4qeDFEiRZ433A1dytZNX1We45VSQ0IOGhF1ByPLpOpwDe7fDK2g",
+   "dev_url": "https://play.google.com/store/apps/details?id=hidden.object.find.seek.search.mystery.puzzle.games.free",
+   "studio": null
+  },
+  {
+   "rank": 70,
+   "id": "com.loop.packedloop",
+   "name": "Parking Loop",
+   "publisher": "Loop Games A.S.",
+   "icon": "https://play-lh.googleusercontent.com/-6twuEMPoij1qkvaEbMow3MVYzbKDX-sxiQ7Rc0BfBOoKtxZrCFRWErCldaYJmFo2EuwRVPejJZT8vg7eH0ZDKQ",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.loop.packedloop",
+   "studio": null
+  },
+  {
+   "rank": 71,
+   "id": "com.tripledot.angrysmash",
+   "name": "Angry Smash",
+   "publisher": "Tripledot Studios Limited",
+   "icon": "https://play-lh.googleusercontent.com/yxdxdqDBrsmKAdGlvKhAb-JQRxmAFJl1FSuM3DHF7gHhx08d-O3BbytwgHMdJWpp4cdDydK202EEcAczuaZHXg",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.tripledot.angrysmash",
+   "studio": null
+  },
+  {
+   "rank": 72,
    "id": "com.vincentb.MobControl",
    "name": "Mob Control",
    "publisher": "VOODOO",
@@ -682,70 +655,43 @@
    "studio": null
   },
   {
+   "rank": 73,
+   "id": "com.lavalabs.horderush",
+   "name": "Horde Rush",
+   "publisher": "LAVA LABS OYUN YAZILIM VE PAZARLAMA ANONİM ŞİRKETİ",
+   "icon": "https://play-lh.googleusercontent.com/khVrwiVsh8__1enCIUHDrDUO_PyknfTmSqVR221ZvU89aWoFh3lElF0dhrJ75sDxoVwoNmyWo3qxQSNFeQPA",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.lavalabs.horderush",
+   "studio": null
+  },
+  {
+   "rank": 74,
+   "id": "com.tocaboca.tocalifeworld",
+   "name": "Toca Boca World",
+   "publisher": "Toca Boca",
+   "icon": "https://play-lh.googleusercontent.com/lEKobEaVYFjKzD0vrCvemdfwHOcMGMWBjBZ4h_bmN159rdvNOAIc8Zrtc5S6MfDWi9AU8B4_bD07JPT0oBmQng",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.tocaboca.tocalifeworld",
+   "studio": null
+  },
+  {
+   "rank": 75,
+   "id": "com.paradyme.solarsmash",
+   "name": "Solar Smash",
+   "publisher": "Paradyme Games",
+   "icon": "https://play-lh.googleusercontent.com/HaveelKE4sE8wHW3_t8iOOeoG5Ec7r-DBQKEsTIF8BRtnOfghvXNByGwHtEr72EO8EIB2WC8O3DHh4Gfdbh8dQ",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.paradyme.solarsmash",
+   "studio": null
+  },
+  {
    "rank": 76,
-   "id": "com.moonactive.cmboard",
-   "name": "Coin Master - Board Adventure",
-   "publisher": "Moon Active",
-   "icon": "https://play-lh.googleusercontent.com/pFMYxxHpIsLKeaxO9wjVRpAsgMaLKbT1kPwofNQtGi69-6fF_eUyIViAMY66auDrvsJnw2h6S5rpF8XaZcrm",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.moonactive.cmboard",
+   "id": "io.supercent.linkedcubic",
+   "name": "Snake Clash!",
+   "publisher": "Supercent, Inc.",
+   "icon": "https://play-lh.googleusercontent.com/Fn91f9AaIOMqiUGloLfSpA384sfuFdp8ZKF4fAte4T5KSXC-07GMFSriOorIyvkOvy0v2uB_8xIb4ozawiKh",
+   "dev_url": "https://play.google.com/store/apps/details?id=io.supercent.linkedcubic",
    "studio": null
   },
   {
    "rank": 77,
-   "id": "com.metagame.annoying.trick.brainypuzzle",
-   "name": "Brainy Escape Quest",
-   "publisher": "Metagame.Ltd",
-   "icon": "https://play-lh.googleusercontent.com/EQO1HTIiFaiZVBALlV5H1j3nE2Gatq4TAEQiCgaPOd6n9AVp4p2eMfF6lR-BOFEZc1PX-n_bz2PHQVtsm4e0CQ",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.metagame.annoying.trick.brainypuzzle",
-   "studio": null
-  },
-  {
-   "rank": 78,
-   "id": "io.voodoo.holeio",
-   "name": "Hole.io - Original Hole Game",
-   "publisher": "VOODOO",
-   "icon": "https://play-lh.googleusercontent.com/2q9ygrPOfZV35sLpnWnc74ItAGFTwsQjNEiQCiTqU73J3dIBbUsokWCNs7cimWXl3NyBHgjZM12km6hcoFdbEP8",
-   "dev_url": "https://play.google.com/store/apps/details?id=io.voodoo.holeio",
-   "studio": null
-  },
-  {
-   "rank": 79,
-   "id": "com.tricky.brain.annoying.puzzle.prank.master",
-   "name": "Tricky Brain: Annoying Puzzle",
-   "publisher": "FemeAves",
-   "icon": "https://play-lh.googleusercontent.com/fNcHP8UOQJa6xGvvqMjaatMcJWy8oBGls3od79Lff-TRI5unPakWPmmLEk5aHfgkO61E7yR2uMfIrSbM966gvQQ",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.tricky.brain.annoying.puzzle.prank.master",
-   "studio": null
-  },
-  {
-   "rank": 80,
-   "id": "sniper.war.target.soldier.shooter.aldagames.com",
-   "name": "Ghost Sniper: War FPS Shooter",
-   "publisher": "Alda Games",
-   "icon": "https://play-lh.googleusercontent.com/75K0gIcTq9VlnOHwKB5Iz5tCVVxMmL2bXWlPT_FbytKAeOLmgvcQTH1UV0y-3bN4S3J5y_KX3v-NI8TzBpQCBQ",
-   "dev_url": "https://play.google.com/store/apps/details?id=sniper.war.target.soldier.shooter.aldagames.com",
-   "studio": null
-  },
-  {
-   "rank": 81,
-   "id": "com.yg.mini.games",
-   "name": "Relax Mini Games",
-   "publisher": "SUPERIOR  STUDIO",
-   "icon": "https://play-lh.googleusercontent.com/svuPSiGNjjZAjMZolPgPTI2VBMWUxksxnE_2_if58hKp10IP9yBB8JyXXx-e_RXNfuGSUbIxy-gI-NOc3nGQJg",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.yg.mini.games",
-   "studio": null
-  },
-  {
-   "rank": 82,
-   "id": "com.nebula.tiles",
-   "name": "Tap Tile!",
-   "publisher": "Nebula  Studio",
-   "icon": "https://play-lh.googleusercontent.com/5HW3dlzybd3avrILco5uG-8PnxCFbcMBQG7iu9rNOGMVYu4n8R89iIXd93f9mhYD5bK5ODU_9iRO5j7vMgYa",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.nebula.tiles",
-   "studio": null
-  },
-  {
-   "rank": 83,
    "id": "com.mobsmile.coinbounce",
    "name": "Coin Bounce",
    "publisher": "Mobsmile Games AS",
@@ -754,34 +700,34 @@
    "studio": null
   },
   {
-   "rank": 84,
-   "id": "com.brain.logic.joygame",
-   "name": "Brain Puzzle 2: Logic Twist",
-   "publisher": "JoyGame Studio",
-   "icon": "https://play-lh.googleusercontent.com/4vZRLpvVjCUKN1_aWozNDlyuUSHDbztHg5WWN3upYFki--aKkInK2Ct_7jexBH6RHTRh2w0swstYaaJNYhDnjA",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.brain.logic.joygame",
+   "rank": 78,
+   "id": "sniper.war.target.soldier.shooter.aldagames.com",
+   "name": "Ghost Sniper: War FPS Shooter",
+   "publisher": "Alda Games",
+   "icon": "https://play-lh.googleusercontent.com/75K0gIcTq9VlnOHwKB5Iz5tCVVxMmL2bXWlPT_FbytKAeOLmgvcQTH1UV0y-3bN4S3J5y_KX3v-NI8TzBpQCBQ",
+   "dev_url": "https://play.google.com/store/apps/details?id=sniper.war.target.soldier.shooter.aldagames.com",
    "studio": null
   },
   {
-   "rank": 85,
-   "id": "com.mahjong.master.solitaire.match.puzzle",
-   "name": "Mahjong Master: Daily Match",
-   "publisher": "Mindful Daily Puzzles",
-   "icon": "https://play-lh.googleusercontent.com/nUHFn87Lc2AifraSGdQH3DnwOZNzwEj25zYYk3qz3lsxsAa5p_RbXwCHZg38XpZMOcc4KQqlSMWJHfZiBMzErQ",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.mahjong.master.solitaire.match.puzzle",
+   "rank": 79,
+   "id": "com.yg.mini.games",
+   "name": "Relax Mini Games",
+   "publisher": "SUPERIOR  STUDIO",
+   "icon": "https://play-lh.googleusercontent.com/svuPSiGNjjZAjMZolPgPTI2VBMWUxksxnE_2_if58hKp10IP9yBB8JyXXx-e_RXNfuGSUbIxy-gI-NOc3nGQJg",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.yg.mini.games",
    "studio": null
   },
   {
-   "rank": 86,
-   "id": "com.u1.relax.minigame3",
-   "name": "Mini Challenges: Calm Games",
-   "publisher": "UltraPub",
-   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaSLzFYZK_fEYps4kyhFyqObbfUjTfkIejtzdhXddNzqC2xz2Umj8mFfz26Yo36E_1XPvcB2dx55IVR3CTxBoK9lDffYUG2",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.u1.relax.minigame3",
+   "rank": 80,
+   "id": "com.tricky.brain.annoying.puzzle.prank.master",
+   "name": "Tricky Brain: Annoying Puzzle",
+   "publisher": "FemeAves",
+   "icon": "https://play-lh.googleusercontent.com/fNcHP8UOQJa6xGvvqMjaatMcJWy8oBGls3od79Lff-TRI5unPakWPmmLEk5aHfgkO61E7yR2uMfIrSbM966gvQQ",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.tricky.brain.annoying.puzzle.prank.master",
    "studio": null
   },
   {
-   "rank": 87,
+   "rank": 81,
    "id": "com.miniclip.eightballpool",
    "name": "8 Ball Pool",
    "publisher": "Miniclip.com",
@@ -790,106 +736,61 @@
    "studio": "Miniclip"
   },
   {
+   "rank": 82,
+   "id": "com.robtopx.geometryjumplite",
+   "name": "Geometry Dash Lite",
+   "publisher": "RobTop Games",
+   "icon": "https://play-lh.googleusercontent.com/StEbdIF-rV4EoYfIdaP07zClA50KSs-i9o12kceyecfw8R0nwYfzqV64h3UlEzh_fCqxyNCj7Bb7ro86pfYDsSU",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjumplite",
+   "studio": null
+  },
+  {
+   "rank": 83,
+   "id": "com.nebula.tiles",
+   "name": "Tap Tile!",
+   "publisher": "Nebula  Studio",
+   "icon": "https://play-lh.googleusercontent.com/5HW3dlzybd3avrILco5uG-8PnxCFbcMBQG7iu9rNOGMVYu4n8R89iIXd93f9mhYD5bK5ODU_9iRO5j7vMgYa",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.nebula.tiles",
+   "studio": null
+  },
+  {
+   "rank": 84,
+   "id": "com.hungrystudio.mahjong",
+   "name": "Double Tile! - Mahjong Puzzle",
+   "publisher": "HungryStudio",
+   "icon": "https://play-lh.googleusercontent.com/tPTCps2POVQgdwglbCP4Q5oF3pYU4ChqVA0LzxQVbqohPJGGZJH5H1FjLhZUYk5HSUS07NRN3H0iDAJClRwX",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.hungrystudio.mahjong",
+   "studio": null
+  },
+  {
+   "rank": 85,
+   "id": "com.kkz.antistress.satisfying.relax.toys.games",
+   "name": "Satisfying Toys : Calm Games",
+   "publisher": "Koko Zone",
+   "icon": "https://play-lh.googleusercontent.com/YHR_cP7EwPqqaWOBuHhRXpwXMyy82z5eg0e0HV4kOEZYl8t8kVM-T2WRkh6wM0VtuFfHwkwKaON2nFbsxXSLnA",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.kkz.antistress.satisfying.relax.toys.games",
+   "studio": null
+  },
+  {
+   "rank": 86,
+   "id": "com.metagame.annoying.trick.brainypuzzle",
+   "name": "Brainy Escape Quest",
+   "publisher": "Metagame.Ltd",
+   "icon": "https://play-lh.googleusercontent.com/EQO1HTIiFaiZVBALlV5H1j3nE2Gatq4TAEQiCgaPOd6n9AVp4p2eMfF6lR-BOFEZc1PX-n_bz2PHQVtsm4e0CQ",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.metagame.annoying.trick.brainypuzzle",
+   "studio": null
+  },
+  {
+   "rank": 87,
+   "id": "io.voodoo.holeio",
+   "name": "Hole.io - Original Hole Game",
+   "publisher": "VOODOO",
+   "icon": "https://play-lh.googleusercontent.com/2q9ygrPOfZV35sLpnWnc74ItAGFTwsQjNEiQCiTqU73J3dIBbUsokWCNs7cimWXl3NyBHgjZM12km6hcoFdbEP8",
+   "dev_url": "https://play.google.com/store/apps/details?id=io.voodoo.holeio",
+   "studio": null
+  },
+  {
    "rank": 88,
-   "id": "com.ecffri.arrows",
-   "name": "Arrows – Puzzle Escape",
-   "publisher": "Lessmore GmbH",
-   "icon": "https://play-lh.googleusercontent.com/lMmSA4L1MNUvZ3w4c_T10tJvrptwAdObx8WxAzn5SuboyQtrwMPy1Grqqlgg6qBpgf4PQWvk7QPsiPy6R5ZIQQ",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.ecffri.arrows",
-   "studio": "Lessmore"
-  },
-  {
-   "rank": 89,
-   "id": "find.tidy.house.sort.puzzle.game",
-   "name": "Tidy House: Find Objects",
-   "publisher": "Shycheese",
-   "icon": "https://play-lh.googleusercontent.com/WHoD2Ww9t52Ioot6KVn3W7EM21D-TrIS2P0G-Hj6NnXGIn1VLe_N_Rn517GfPxnlgaNqQ13niMzeq3jCoehSag",
-   "dev_url": "https://play.google.com/store/apps/details?id=find.tidy.house.sort.puzzle.game",
-   "studio": null
-  },
-  {
-   "rank": 90,
-   "id": "sort.casual.color.cat.puzzle.match",
-   "name": "Cutie Sort",
-   "publisher": "Ladaneta Games",
-   "icon": "https://play-lh.googleusercontent.com/aw43JKEBw9Alf8_s2hE-nwP2uxxLZCtixwKtKQAG-RUWr-I_CrfDxWfUrys9PesLyOVzu-BsJ3E1S7zNq_p28w",
-   "dev_url": "https://play.google.com/store/apps/details?id=sort.casual.color.cat.puzzle.match",
-   "studio": null
-  },
-  {
-   "rank": 91,
-   "id": "com.RC58.fashion.arena.dressup.game",
-   "name": "Fashion Arena: Dress Up Game",
-   "publisher": "Sprigame",
-   "icon": "https://play-lh.googleusercontent.com/JzvFxE0co67ohn6mvlJh7uQivaJKMsGtm4a_smiWW_jQRuHwZknZrV7oKxTb8peMcHv7Z06FchCqOICxzVFRWrY",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.RC58.fashion.arena.dressup.game",
-   "studio": null
-  },
-  {
-   "rank": 92,
-   "id": "com.easybrain.arrow.puzzle.game",
-   "name": "Arrow Puzzle: Tap Puzzle Games",
-   "publisher": "Easybrain",
-   "icon": "https://play-lh.googleusercontent.com/b--9J_VPY-VBj6ZAYDkXBZIni5JSi44_tFOeJ_HW3uVnxw1XNIkUvHF8qT9V6aLzyK_W4U5EAlDoofjjOfqWXQ",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.easybrain.arrow.puzzle.game",
-   "studio": "Easybrain"
-  },
-  {
-   "rank": 93,
-   "id": "solitaire.patience.card.games.klondike.free",
-   "name": "Solitaire - Classic Card Games",
-   "publisher": "Guru Puzzle Game",
-   "icon": "https://play-lh.googleusercontent.com/nVTU-EbcHkMg-KXt93shtsgX506v_zDBLG04H2pnp4Lom2J_mSp5gHO5YtZhCSpDpLJUgBYneCd5h6oDduKJ6Q",
-   "dev_url": "https://play.google.com/store/apps/details?id=solitaire.patience.card.games.klondike.free",
-   "studio": null
-  },
-  {
-   "rank": 94,
-   "id": "com.thrivegames.bashbest",
-   "name": "Tiki Smash! Smashing game",
-   "publisher": "PeopleFun",
-   "icon": "https://play-lh.googleusercontent.com/wrL6_KaT0gzj3fdSmXCZ8JTFGZEsawfEubff2OglqIZSWxKm2WaIi481qokmQ-n2e7mCsQeGPpDSsSaAoW6mCJI",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.thrivegames.bashbest",
-   "studio": null
-  },
-  {
-   "rank": 95,
-   "id": "com.merge.game.foodstars",
-   "name": "Foodstars: Merge & Cook",
-   "publisher": "Happibits Game",
-   "icon": "https://play-lh.googleusercontent.com/Im8ZgA8vxRQwoc0PdmVjkPEPpU115CAsXfXuYc830Px6r4O7N-g2xY-7xM40CpIdz4oJKQRQY94uKGvHOpRj-o0",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.merge.game.foodstars",
-   "studio": null
-  },
-  {
-   "rank": 96,
-   "id": "com.GybeGames.ColorBlockJam",
-   "name": "Color Block Jam",
-   "publisher": "Rollic Games",
-   "icon": "https://play-lh.googleusercontent.com/noOviEsN6nME2mCg7UZlqLD1iVVdgofHnZTiIzQcEap4W3B7EQdCTiS1jPnV9zYrJBhlSJMlR2N7RKDEEZ5tVg",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.GybeGames.ColorBlockJam",
-   "studio": null
-  },
-  {
-   "rank": 97,
-   "id": "com.kiloo.subwaysurf",
-   "name": "Subway Surfers",
-   "publisher": "SYBO Games",
-   "icon": "https://play-lh.googleusercontent.com/G1eIJ3yor1yW20izrYjOfCzHgVkRtewlfPFG9CEFTHzSI2m0Lwds_Y1xYgeg21CFok_UXrol-ox2IwqL4JMrLQ",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf",
-   "studio": "SYBO"
-  },
-  {
-   "rank": 98,
-   "id": "com.superplaystudios.disneysolitairedreams",
-   "name": "Disney Solitaire",
-   "publisher": "SuperPlay.",
-   "icon": "https://play-lh.googleusercontent.com/BpyKPyeCiAoCtYP23WtOoHW1G_4IAGUyk4G6V_5YNmXomuBwNC5ZnSq5OfxejW-Ufuukma8-UYZirB2wz3m8UnM",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.superplaystudios.disneysolitairedreams",
-   "studio": null
-  },
-  {
-   "rank": 99,
    "id": "com.huirongsheng.hotspin",
    "name": "Hot Spin 777",
    "publisher": "HUIRONGSHENG LIMITED",
@@ -898,12 +799,111 @@
    "studio": null
   },
   {
+   "rank": 89,
+   "id": "solitaire.patience.card.games.klondike.free",
+   "name": "Solitaire - Classic Card Games",
+   "publisher": "Guru Puzzle Game",
+   "icon": "https://play-lh.googleusercontent.com/nVTU-EbcHkMg-KXt93shtsgX506v_zDBLG04H2pnp4Lom2J_mSp5gHO5YtZhCSpDpLJUgBYneCd5h6oDduKJ6Q",
+   "dev_url": "https://play.google.com/store/apps/details?id=solitaire.patience.card.games.klondike.free",
+   "studio": null
+  },
+  {
+   "rank": 90,
+   "id": "com.mahjong.master.solitaire.match.puzzle",
+   "name": "Mahjong Master: Daily Match",
+   "publisher": "Mindful Daily Puzzles",
+   "icon": "https://play-lh.googleusercontent.com/nUHFn87Lc2AifraSGdQH3DnwOZNzwEj25zYYk3qz3lsxsAa5p_RbXwCHZg38XpZMOcc4KQqlSMWJHfZiBMzErQ",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.mahjong.master.solitaire.match.puzzle",
+   "studio": null
+  },
+  {
+   "rank": 91,
+   "id": "com.playstrom.keycap",
+   "name": "My KeyCap — ASMR Clicker",
+   "publisher": "SayGames Ltd",
+   "icon": "https://play-lh.googleusercontent.com/5lCMnDVbSAa3J46w9bLts9nC6vJJ0M8M_gTjFG5IWzRzKXbp0n2vkHws4BxOdMmPQT4jor8R00M6ilQ6bahldw",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.playstrom.keycap",
+   "studio": null
+  },
+  {
+   "rank": 92,
+   "id": "com.rocket.holeit",
+   "name": "Hole it!",
+   "publisher": "Supersonic Studios LTD",
+   "icon": "https://play-lh.googleusercontent.com/cobjoSw12bKF6VS1SqVxb6E9mRCDQ0sbQsOC3NhTanleIB1PCkMgOZlCmwUtEKokKnBFR6qqHel4cdrPKM4QzSo",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.rocket.holeit",
+   "studio": null
+  },
+  {
+   "rank": 93,
+   "id": "com.easybrain.arrow.puzzle.game",
+   "name": "Arrow Puzzle: Tap Puzzle Games",
+   "publisher": "Easybrain",
+   "icon": "https://play-lh.googleusercontent.com/b--9J_VPY-VBj6ZAYDkXBZIni5JSi44_tFOeJ_HW3uVnxw1XNIkUvHF8qT9V6aLzyK_W4U5EAlDoofjjOfqWXQ",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.easybrain.arrow.puzzle.game",
+   "studio": "Easybrain"
+  },
+  {
+   "rank": 94,
+   "id": "com.liteorange.hometopia",
+   "name": "Frost Valley™: Merge & Story",
+   "publisher": "Tuyoo Games (HK) Limited",
+   "icon": "https://play-lh.googleusercontent.com/qfH1hezXgw-0E6kkcdq0VUKepQGj543iTA0XUrwLW0FlMOwdM08Ean_TrVvCJ0F86VZ-n5sasuZVxf1ajLNA6A",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.liteorange.hometopia",
+   "studio": null
+  },
+  {
+   "rank": 95,
+   "id": "com.GybeGames.ColorBlockJam",
+   "name": "Color Block Jam",
+   "publisher": "Rollic Games",
+   "icon": "https://play-lh.googleusercontent.com/noOviEsN6nME2mCg7UZlqLD1iVVdgofHnZTiIzQcEap4W3B7EQdCTiS1jPnV9zYrJBhlSJMlR2N7RKDEEZ5tVg",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.GybeGames.ColorBlockJam",
+   "studio": null
+  },
+  {
+   "rank": 96,
+   "id": "sort.casual.color.cat.puzzle.match",
+   "name": "Cutie Sort",
+   "publisher": "Ladaneta Games",
+   "icon": "https://play-lh.googleusercontent.com/aw43JKEBw9Alf8_s2hE-nwP2uxxLZCtixwKtKQAG-RUWr-I_CrfDxWfUrys9PesLyOVzu-BsJ3E1S7zNq_p28w",
+   "dev_url": "https://play.google.com/store/apps/details?id=sort.casual.color.cat.puzzle.match",
+   "studio": null
+  },
+  {
+   "rank": 97,
+   "id": "com.merge.game.foodstars",
+   "name": "Foodstars: Merge & Cook",
+   "publisher": "Happibits Game",
+   "icon": "https://play-lh.googleusercontent.com/Im8ZgA8vxRQwoc0PdmVjkPEPpU115CAsXfXuYc830Px6r4O7N-g2xY-7xM40CpIdz4oJKQRQY94uKGvHOpRj-o0",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.merge.game.foodstars",
+   "studio": null
+  },
+  {
+   "rank": 98,
+   "id": "busflow.traffic.puzzle",
+   "name": "Bus Crowd - Traffic Jam",
+   "publisher": "Hyper Surfer Games",
+   "icon": "https://play-lh.googleusercontent.com/RwFIyYCHn8ZliNj_xfaV4Ndc3h3J6tb9Q8xhKB80WFA_cia_i6QDwW5Dun_3ILx6mS1AKmNWG3wGjSp6LoOCIg",
+   "dev_url": "https://play.google.com/store/apps/details?id=busflow.traffic.puzzle",
+   "studio": null
+  },
+  {
+   "rank": 99,
+   "id": "com.ecffri.arrows",
+   "name": "Arrows – Puzzle Escape",
+   "publisher": "Lessmore GmbH",
+   "icon": "https://play-lh.googleusercontent.com/lMmSA4L1MNUvZ3w4c_T10tJvrptwAdObx8WxAzn5SuboyQtrwMPy1Grqqlgg6qBpgf4PQWvk7QPsiPy6R5ZIQQ",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.ecffri.arrows",
+   "studio": "Lessmore"
+  },
+  {
    "rank": 100,
-   "id": "com.cassette.aquapark",
-   "name": "Aquapark.io",
-   "publisher": "VOODOO",
-   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaTHt6Yq74-MCZulGMJjnxMwqjSGzqUzrWPMFZ-fl5YoOVAahVLEptbMNzZK_DHjwwNSqpD2Tp05zsYXaioiJuYTxTUclA",
-   "dev_url": "https://play.google.com/store/apps/details?id=com.cassette.aquapark",
+   "id": "com.thrivegames.bashbest",
+   "name": "Tiki Smash! Smashing game",
+   "publisher": "PeopleFun",
+   "icon": "https://play-lh.googleusercontent.com/wrL6_KaT0gzj3fdSmXCZ8JTFGZEsawfEubff2OglqIZSWxKm2WaIi481qokmQ-n2e7mCsQeGPpDSsSaAoW6mCJI",
+   "dev_url": "https://play.google.com/store/apps/details?id=com.thrivegames.bashbest",
    "studio": null
   }
  ]
